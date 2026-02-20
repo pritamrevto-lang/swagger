@@ -1,0 +1,14 @@
+openapi: 3.0.0
+info:
+  title: My API
+  version: 1.0.0
+servers:
+- url: /
+paths:
+  /hello:
+    get:
+      summary: Hello world
+      responses:
+        "200":
+          description: OK
+components: {}
